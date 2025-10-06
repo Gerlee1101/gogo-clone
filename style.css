@@ -1,0 +1,70 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+.gogo{
+    width: 100wv;
+}
+.header{
+    width: 100%;
+    
+}
+.menu{
+     width: 100%;
+    padding-left: 40px;
+    padding-right: 40px;
+    display: flex;
+    
+  
+}
+.menu-left{
+    flex: content;
+    width: 100%;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    justify-content: space-around;
+    font-size: 16px;
+}
+
+.menu img{
+width: 200px;
+height: 43px;
+}
+.justify-between{
+    display: flex;
+    justify-content: space-between;
+}
+.align-center{
+    display: flex;
+    align-items: center;
+}
+.seacrh-button{
+    width: 20px;
+    height: 20px;
+}
+.seacrh-button img{
+    width: 20px;
+    height: auto;
+   
+}
+.weather img{
+    width: 20px;
+}    
+.right-1{
+    width:100%;
+    height: auto;
+    margin-right: 30px;
+    /* row-gap: 5px; */
+}
+.right-1 img{
+    width: 20px;
+}
+.flex-column{
+    display: flex;
+    flex-direction: column;
+
+}
+.flex-row{
+    display: flex;
+    flex-direction: row;
+}
